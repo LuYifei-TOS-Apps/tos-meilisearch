@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Meilisearch">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#722456"/>
+  <circle cx="112" cy="111" r="46" fill="none" stroke="#fff0f8" stroke-width="14"/>
+  <path d="m146 146 39 39M88 111h48m-24-24v48" fill="none" stroke="#f5a7cb" stroke-linecap="round" stroke-width="12"/>
+</svg>

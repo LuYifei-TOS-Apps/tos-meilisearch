@@ -1,0 +1,33 @@
+{
+  "id": "meilisearch",
+  "recipe": "meilisearch-v1",
+  "version": "1.58.0.1",
+  "publisher": "Lu Yifei",
+  "official": "https://github.com/meilisearch/meilisearch",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-meilisearch#readme",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Meilisearch",
+      "auth": "Meilisearch contributors",
+      "descript": "Index and search application documents using the Meilisearch HTTP API on your NAS.",
+      "important": "The API uses port 19211. Follow the guide to retrieve the generated master key.",
+      "release_note": "Initial TOS package based on Meilisearch 1.58.0."
+    },
+    "zh-cn": {
+      "name": "Meilisearch",
+      "auth": "Meilisearch 贡献者",
+      "descript": "通过 NAS 上的 Meilisearch HTTP API 为应用文档建立索引并搜索。",
+      "important": "API 使用 19211 端口，初始主密钥获取方式见使用说明。",
+      "release_note": "基于 Meilisearch 1.58.0 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "Meilisearch",
+      "auth": "Meilisearch 貢獻者",
+      "descript": "透過 NAS 上的 Meilisearch HTTP API 為應用程式文件建立索引及搜尋。",
+      "important": "API 使用 19211 連接埠，初始主金鑰取得方式見使用說明。",
+      "release_note": "以 Meilisearch 1.58.0 為基礎的首個 TOS 版本。"
+    }
+  }
+}
